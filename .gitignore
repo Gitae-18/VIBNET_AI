@@ -1,0 +1,8 @@
+*
+!.gitignore
+!4.0/
+!4.0/Projects/
+!4.0/Projects/STM32N6570-DK/
+!4.0/Projects/STM32N6570-DK/Applications/
+!4.0/Projects/STM32N6570-DK/Applications/hello_world/
+!4.0/Projects/STM32N6570-DK/Applications/hello_world/**
